@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.2](https://github.com/LinkeD365/BulkDataStudio/compare/1.3.1...1.3.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* update @pptb/types and vite dependencies to latest versions ([3a3a57e](https://github.com/LinkeD365/BulkDataStudio/commit/3a3a57e9d92373f1cf8915dae605f9ff75231b72))
+* update @pptb/types and vite dependencies to latest versions ([eb06f11](https://github.com/LinkeD365/BulkDataStudio/commit/eb06f1119900d7aaf91b0489d380cb43cbcf96d7))
+
 ## [1.3.1](https://github.com/LinkeD365/BulkDataStudio/compare/1.3.0...1.3.1) (2026-10-21)
 
 
